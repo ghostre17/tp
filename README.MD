@@ -93,7 +93,7 @@ Rasio variansi terhadap mean yang mendekati 1 menunjukkan bahwa variansi data ak
 Dengan demikian, distribusi Poisson dapat digunakan sebagai pendekatan untuk memodelkan jumlah kejadian tahunan pada dataset tersebut.
 =======================================
 
-#4. Epl Match
+# 4. Epl Match
 Perhitungan gol di sepak bola premier leage adalah kejadian acak tetapi kita disini menghitung satuan angka (1,2,3... gol) per pertandingan. Sehingga data ini dapat dimodelkan dengan poisson. Data yang digunakan adalah data pertandingan premier league dari tahun 2000-2025 dengan total 9.380 pertandingan.
 
 ## Peubah Acak
@@ -109,6 +109,8 @@ Total goals (home + away): mean = 2.72
 Total goals (home + away): Var(x + y) = var(x) + var(y) + 2*Cov(x,y)
 Cov(x,y) = -0.1286 
 sehingga var(x + y) = 1.70 + 1.34 + 2(-0.1286) = 2.79
+
+Bisa dilihat pada data ini varian dan mean memiliki total yang hampir sama. Polaini sangat mendekati ciri-ciri poisson yang memiliki twin number yaitu mean dan varian yang mendekati sama.
 
 ## Peluang
 Rumus: P(x) = (e^(-λ)*λ^x) / x!
