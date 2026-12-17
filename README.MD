@@ -1,4 +1,3 @@
-=======================================
 # 1. Bundesliga
 ## problem/data: 
 Banyaknya gol dalam pertandingan sepak bola merupakan kejadian yang relatif jarang, terjadi secara acak, dan dihitung per satuan pertandingan, sehingga dapat dimodelkan dengan distribusi Poisson. Data yang digunakan adalah hasil pertandingan Bundesliga musim 1997 (306 pertandingan; 1 Agustus 1997 sampai 9 Mei 1998) dari dataset Bundesliga, package R vcd, via Rdatasets. Setiap pertandingan menghasilkan dua pengamatan (gol tim kandang dan tim tandang), sehingga diperoleh n = 612 pengamatan. Jumlah gol yang dicetak satu tim bernilai 0 sampai 6.
@@ -33,14 +32,13 @@ Peluang suatu tim tidak mencetak gol sebesar 23,63%, mencetak tepat 2 gol sebesa
 Nilai-nilai ini dekat dengan proporsi pada data.
 
 ## Mean dan variansi:
-Secara teoretis, E(X) = Var(X) = λ ≈ 1,4428. Dari data: mean sampel = 1,4428, variansi sampel = 1,5074, dengan rasio variansi/mean ≈ 1,045. 
-Rasio yang mendekati 1 menunjukkan asumsi Poisson (equidispersion) cukup beralasan.
-=======================================
+Secara teoretis, E(X) = Var(X) = λ ≈ 1,4428. Dari data: mean sampel = 1,4428, variansi sampel = 1,5074, dengan rasio variansi/mean ≈ 1,045.Rasio yang mendekati 1 menunjukkan asumsi Poisson (equidispersion) cukup beralasan.
 
 
 
 
-=======================================
+
+
 # 2. Discoveries
 
 ## Permasalahan dan eksperimen (data yang digunakan)
@@ -99,11 +97,11 @@ Rasio variansi terhadap mean adalah: 3,7942/3,725 = 1,0186
 Rasio variansi terhadap mean yang mendekati 1 menunjukkan bahwa variansi data aktual relatif dekat dengan mean-nya. Hal ini sesuai dengan salah satu karakteristik distribusi Poisson, yaitu memiliki mean dan variansi yang sama (equidispersion).
 
 Dengan demikian, distribusi Poisson dapat digunakan sebagai pendekatan untuk memodelkan jumlah kejadian tahunan pada dataset tersebut.
-=======================================
 
 
 
-=======================================
+
+
 # 4. Epl Match
 Perhitungan gol di sepak bola premier leage adalah kejadian acak tetapi kita disini menghitung satuan angka (1,2,3... gol) per pertandingan. Sehingga data ini dapat dimodelkan dengan poisson. Data yang digunakan adalah data pertandingan premier league dari tahun 2000-2025 dengan total 9.380 pertandingan.
 
@@ -144,7 +142,4 @@ Berdasarkan perhitungan tersebut dapat diartikan peluang terjadinya 0 gol dalam 
 2 gol | Fakta = 2238 pertandingan |Poisson = 2287 pertandingan
 3 gol | Fakta = 2057 pertandingan |Poisson = 2072 pertandingan
 ```
-
-=======================================
-
 
