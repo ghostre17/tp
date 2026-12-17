@@ -3,6 +3,7 @@
 ## problem/data: 
 Banyaknya gol dalam pertandingan sepak bola merupakan kejadian yang relatif jarang, terjadi secara acak, dan dihitung per satuan pertandingan, sehingga dapat dimodelkan dengan distribusi Poisson. Data yang digunakan adalah hasil pertandingan Bundesliga musim 1997 (306 pertandingan; 1 Agustus 1997 sampai 9 Mei 1998) dari dataset Bundesliga, package R vcd, via Rdatasets. Setiap pertandingan menghasilkan dua pengamatan (gol tim kandang dan tim tandang), sehingga diperoleh n = 612 pengamatan. Jumlah gol yang dicetak satu tim bernilai 0 sampai 6.
 
+```teks
     observasi      harapan
 0          153  144.592845
 1          199  208.620068
@@ -11,6 +12,7 @@ Banyaknya gol dalam pertandingan sepak bola merupakan kejadian yang relatif jara
 4           26   26.107945
 5           10    7.533763
 6            2    1.811632
+```
 
 ## Peubah acak:
 X = banyaknya gol yang dicetak oleh satu tim dalam satu pertandingan. X adalah peubah acak diskrit dengan X ∈ {0, 1, 2, ...}, dan diasumsikan X ~ Poisson(λ).
@@ -31,14 +33,16 @@ Secara teoretis, E(X) = Var(X) = λ ≈ 1,4428. Dari data: mean sampel = 1,4428,
 Rasio yang mendekati 1 menunjukkan asumsi Poisson (equidispersion) cukup beralasan.
 =======================================
 
+
+
+
 =======================================
 # 2. Discoveries
 
 ## Permasalahan dan eksperimen (data yang digunakan)
-Penelitian ini bertujuan untuk mengamati pola frekuensi kejadian dalam periode tahunan menggunakan distribusi Poisson.
-Data yang digunakan merupakan data observasi selama 40 tahun, mulai dari tahun 1890 hingga 1929. Setiap observasi menunjukkan jumlah kejadian yang tercatat dalam satu tahun.
-Eksperimen dilakukan dengan mengamati jumlah kejadian pada setiap tahun, kemudian menggunakan distribusi Poisson untuk memodelkan probabilitas terjadinya sejumlah kejadian dalam satu tahun.
+Penelitian ini bertujuan untuk mengamati pola frekuensi kejadian dalam periode tahunan menggunakan distribusi Poisson. Data yang digunakan merupakan data observasi selama 40 tahun, mulai dari tahun 1890 hingga 1929. Setiap observasi menunjukkan jumlah kejadian yang tercatat dalam satu tahun. Eksperimen dilakukan dengan mengamati jumlah kejadian pada setiap tahun, kemudian menggunakan distribusi Poisson untuk memodelkan probabilitas terjadinya sejumlah kejadian dalam satu tahun.
 
+```teks
 Jumlah Kejadian (X) | Frekuensi Observasi |	Frekuensi Harapan
 0	                                  2	                0.965
 1	                                  0	                3.593
@@ -52,6 +56,7 @@ Jumlah Kejadian (X) | Frekuensi Observasi |	Frekuensi Harapan
 9	                                  0	                0.367
 10	                                  0	                0.137
 11	                                  0	                0.046
+```
 
 ## Peubah acak:
 X = banyaknya kejadian yang tercatat dalam satu tahun.
@@ -93,6 +98,9 @@ Rasio variansi terhadap mean yang mendekati 1 menunjukkan bahwa variansi data ak
 Dengan demikian, distribusi Poisson dapat digunakan sebagai pendekatan untuk memodelkan jumlah kejadian tahunan pada dataset tersebut.
 =======================================
 
+
+
+=======================================
 # 4. Epl Match
 Perhitungan gol di sepak bola premier leage adalah kejadian acak tetapi kita disini menghitung satuan angka (1,2,3... gol) per pertandingan. Sehingga data ini dapat dimodelkan dengan poisson. Data yang digunakan adalah data pertandingan premier league dari tahun 2000-2025 dengan total 9.380 pertandingan.
 
@@ -127,6 +135,6 @@ Berdasarkan perhitungan tersebut dapat diartikan peluang terjadinya 0 gol dalam 
 1 gol | Fakta = 1626 pertandingan |Poisson = 1683 pertandingan
 2 gol | Fakta = 2238 pertandingan |Poisson = 2287 pertandingan
 3 gol | Fakta = 2057 pertandingan |Poisson = 2072 pertandingan
-
+=======================================
 
 
