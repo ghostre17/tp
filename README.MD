@@ -132,9 +132,7 @@ Jadi: p(x) = (e^(-2.72)*2.72^2) / 2! = 0.2437
 Jadi: p(x) = (e^(-2.72)*2.72^3) / 3! = 0.2209
 ```
 
-Berdasarkan perhitungan tersebut dapat diartikan peluang terjadinya 0 gol dalam 1 pertandingan adalah 6.59%, peluang terjadinya 1 gol dalam pertandingan adalah 17.92% begitupun seterusnya. Dan dari situ jika kita kalikan dengan jumlah seluruh pertandingan maka didapat:
-
-0.0659 * 9380 = 618.14 dibulatkan ke yang terbesar manjadi 619. berarti poisson menebak 619 pertandingan dari 9380 pertandingan hasilnya 0-0. dan fakta yang terdapat di data adalah 692 (cukup dekat) dari 9380 pertandingan. Dari 0-3 gol dengan begitu didapatkan data secara keseluruhan:
+Berdasarkan perhitungan tersebut dapat diartikan peluang terjadinya 0 gol dalam 1 pertandingan adalah 6.59%, peluang terjadinya 1 gol dalam pertandingan adalah 17.92% begitupun seterusnya. Dan dari situ jika kita kalikan dengan jumlah seluruh pertandingan maka didapat 0.0659 * 9380 = 618.14 dibulatkan ke yang terbesar manjadi 619. berarti poisson menebak 619 pertandingan dari 9380 pertandingan hasilnya 0-0. dan fakta yang terdapat di data adalah 692 (cukup dekat) dari 9380 pertandingan. Dari 0-3 gol dengan begitu didapatkan data secara keseluruhan:
 
 ```teks
 0 gol | Fakta = 692 pertandingan |Poisson = 619 pertandingan
