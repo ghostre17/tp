@@ -115,30 +115,37 @@ x = Banyaknya gol yang dicetak dalam 1 pertandingan
 λ = rata-rata jumlah gol yang didapat.
 
 ## Mean dan Varian
+```teks
 Home goals: mean = 1.54 , varian = 1.70
 Away goals: mean = 1.18 , varian = 1.34
 Total goals (home + away): mean = 2.72 
 Total goals (home + away): Var(x + y) = var(x) + var(y) + 2*Cov(x,y)
 Cov(x,y) = -0.1286 
 sehingga var(x + y) = 1.70 + 1.34 + 2(-0.1286) = 2.79
+```
 
 Bisa dilihat pada data ini varian dan mean memiliki total yang hampir sama. Polaini sangat mendekati ciri-ciri poisson yang memiliki twin number yaitu mean dan varian yang mendekati sama.
 
 ## Peluang
+```teks
 Rumus: P(x) = (e^(-λ)*λ^x) / x!
 Jadi: p(x) = (e^(-2.72)*2.72^0) / 0! = 0.0659 
 Jadi: p(x) = (e^(-2.72)*2.72^1) / 1! = 0.1792
 Jadi: p(x) = (e^(-2.72)*2.72^2) / 2! = 0.2437
 Jadi: p(x) = (e^(-2.72)*2.72^3) / 3! = 0.2209
+```
 
 Berdasarkan perhitungan tersebut dapat diartikan peluang terjadinya 0 gol dalam 1 pertandingan adalah 6.59%, peluang terjadinya 1 gol dalam pertandingan adalah 17.92% begitupun seterusnya. Dan dari situ jika kita kalikan dengan jumlah seluruh pertandingan maka didapat:
 
 0.0659 * 9380 = 618.14 dibulatkan ke yang terbesar manjadi 619. berarti poisson menebak 619 pertandingan dari 9380 pertandingan hasilnya 0-0. dan fakta yang terdapat di data adalah 692 (cukup dekat) dari 9380 pertandingan. Dari 0-3 gol dengan begitu didapatkan data secara keseluruhan:
 
+```teks
 0 gol | Fakta = 692 pertandingan |Poisson = 619 pertandingan
 1 gol | Fakta = 1626 pertandingan |Poisson = 1683 pertandingan
 2 gol | Fakta = 2238 pertandingan |Poisson = 2287 pertandingan
 3 gol | Fakta = 2057 pertandingan |Poisson = 2072 pertandingan
+```
+
 =======================================
 
 
