@@ -74,19 +74,18 @@ Dengan demikian, parameter distribusi Poisson yang digunakan adalah λ = 3,725.
 
 ## Peluang
 Dengan menggunakan parameter λ=3,725, beberapa peluang kejadian dapat dihitung menggunakan fungsi probabilitas distribusi Poisson.
+```teks
 Peristiwa	Peluang Poisson	Proporsi Data
 P(X=0)	0,0241	2/40 = 0,0500
 P(X=2)	0,1673	11/40 = 0,2750
 P(X>=3)	0,7188	27/40 = 0,6750
+```
 Berdasarkan perhitungan tersebut, peluang tidak terjadinya kejadian dalam satu tahun adalah sekitar 2,41%, peluang terjadinya tepat 2 kejadian adalah sekitar 16,73%, sedangkan peluang terjadinya 3 kejadian atau lebih adalah sekitar 71,88%.
 
 Nilai peluang teoretis tersebut dapat dibandingkan dengan proporsi aktual pada dataset. Terdapat beberapa perbedaan antara keduanya, tetapi hal tersebut dapat terjadi karena distribusi Poisson merupakan model probabilitas teoretis, sedangkan data yang digunakan hanya terdiri dari 40 pengamatan.
 
 ## Mean dan Variansi
-Secara teoretis, distribusi Poisson memiliki nilai mean dan variansi yang sama dengan parameternya:
-
-E(X)=Var(X)=λ
-
+Secara teoretis, distribusi Poisson memiliki nilai mean dan variansi yang sama dengan parameternya:E(X)=Var(X)=λ
 
 Karena parameter yang diperoleh adalah λ=3,725, maka:
 - Mean teoretis = 3,725
