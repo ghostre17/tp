@@ -21,10 +21,14 @@ X = banyaknya gol yang dicetak oleh satu tim dalam satu pertandingan. X adalah p
 λ = rata-rata gol per tim per pertandingan. Dari data, total gol = 883 sehingga λ̂ = 883/612 ≈ 1,4428.
 
 ## Peluang
+
+```teks
 Peristiwa	Peluang Poisson	Proporsi data
 P(X = 0)	0,2363	153/612 = 0,2500
 P(X = 2)	0,2459	148/612 = 0,2418
 P(X ≥ 3)	0,1769	112/612 = 0,1830
+```
+
 Peluang suatu tim tidak mencetak gol sebesar 23,63%, mencetak tepat 2 gol sebesar 24,59%, dan mencetak 3 gol atau lebih sebesar 17,69%. 
 Nilai-nilai ini dekat dengan proporsi pada data.
 
