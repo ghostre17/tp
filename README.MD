@@ -1,6 +1,6 @@
 # TUGAS BESAR TEORI PELUANG
 ## Analisis Penerapan Distribusi Poisson pada Berbagai Dataset
-## IF-05-02
+##  Kelompok Satria Baja Hitam IF-05-02
 
 ## Anggota Kelompok:
 1. Rafidh Fitrah Uluelang - 108072530012
