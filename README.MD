@@ -79,10 +79,10 @@ Mean (2,718) dan variansi (2,787) berdekatan, dan peluang Poisson mendekati prop
 
 | File | Isi |
 |---|---|
-| `process.ipynb` | Analisis Bundesliga |
+| `bundesliga.ipynb` | Analisis Bundesliga |
 | `pesepeda_london.ipynb` | Analisis kematian pesepeda |
-| `discoveries.ipynb` | Analisis penemuan ilmiah |
-| `data/` | Dataset |
+| `jumlah_penemuan.ipynb` | Analisis penemuan ilmiah |
+| `data/` | Dataset, termasuk data Premier League (`epl_final(1).csv`) |
 
 ## Cara Menjalankan
 
