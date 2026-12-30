@@ -1,4 +1,13 @@
-# 1. Bundesliga
+# TUGAS BESAR TEORI PELUANG
+# Analisis Penerapan Distribusi Poisson pada Berbagai Dataset
+
+### Anggota Kelompok
+1. Muhammad Reyhan Asahy - 108072500150
+2. Muhammad Daffa Aulia Albar - 108072530028
+3. Haziel Agalio Sapury - 108072530007
+4. Rafidh Fitrah Uluelang - 108072530012
+
+## 1. Bundesliga
 ## problem/data: 
 Banyaknya gol dalam pertandingan sepak bola merupakan kejadian yang relatif jarang, terjadi secara acak, dan dihitung per satuan pertandingan, sehingga dapat dimodelkan dengan distribusi Poisson. Data yang digunakan adalah hasil pertandingan Bundesliga musim 1997 (306 pertandingan; 1 Agustus 1997 sampai 9 Mei 1998) dari dataset Bundesliga, package R vcd, via Rdatasets. Setiap pertandingan menghasilkan dua pengamatan (gol tim kandang dan tim tandang), sehingga diperoleh n = 612 pengamatan. Jumlah gol yang dicetak satu tim bernilai 0 sampai 6.
 
